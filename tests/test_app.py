@@ -1,7 +1,11 @@
 import pytest
 from datetime import datetime
 from unittest.mock import MagicMock
-from src.task import task  # 替换为你的主程序文件名（无.py）
+# from src.task import task  # 替换为你的主程序文件名（无.py）
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from src import task
 
 
 # 自定义打印函数，增强可读性
